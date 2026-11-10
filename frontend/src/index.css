@@ -1,0 +1,92 @@
+/* Global styles and design tokens shared across the application. */
+
+:root {
+  /* Neutral scale */
+  --gray-0: #ffffff;
+  --gray-25: #fbfcfe;
+  --gray-50: #f4f7fb;
+  --gray-100: #eef0f5;
+  --gray-200: #e2e5ee;
+  --gray-300: #cdd2de;
+  --gray-400: #9aa1b4;
+  --gray-500: #6b7287;
+  --gray-600: #4b5266;
+  --gray-700: #343a4d;
+  --gray-800: #1f2433;
+  --gray-900: #121624;
+
+  /* Brand */
+  --primary-50: #eff6ff;
+  --primary-100: #dbeafe;
+  --primary-200: #bfdbfe;
+  --primary-500: #2f6fed;
+  --primary-600: #1d4ed8;
+  --primary-700: #1e40af;
+
+  /* Semantic */
+  --success-50: #ecfaf3;
+  --success-600: #14895d;
+  --warning-50: #fff7e8;
+  --warning-600: #b26b00;
+  --danger-50: #fff1f1;
+  --danger-200: #f7caca;
+  --danger-600: #c43a3a;
+  --info-50: #eaf3ff;
+  --info-600: #2a6fc9;
+
+  /* Sidebar */
+  --sidebar-bg: #0c1322;
+  --sidebar-hover: rgba(255, 255, 255, 0.06);
+  --sidebar-border: #1c2740;
+  --sidebar-text: #e7edf6;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(18, 22, 36, 0.05);
+  --shadow-sm: 0 1px 3px rgba(18, 22, 36, 0.06), 0 1px 2px rgba(18, 22, 36, 0.04);
+  --shadow-md: 0 6px 16px -4px rgba(18, 22, 36, 0.08), 0 2px 4px rgba(18, 22, 36, 0.04);
+
+  /* Type */
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-md: 15px;
+  --text-lg: 17px;
+  --text-xl: 20px;
+  --text-2xl: 26px;
+
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: var(--text-base);
+  line-height: 1.5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  color: var(--gray-800);
+  background: var(--gray-50);
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary-500);
+  outline-offset: 2px;
+}
